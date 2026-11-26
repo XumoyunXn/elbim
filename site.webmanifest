@@ -1,0 +1,24 @@
+{
+  "name": "ELBIM GROUP — O'zbekiston",
+  "short_name": "ELBIM",
+  "description": "ELBIM (ELBIM GROUP) — 2008-yildan beri elektronika savdosi va servisi, tekstil texnologiyalari hamda B2B yechimlar.",
+  "start_url": "/uz/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#060a17",
+  "theme_color": "#0a1024",
+  "icons": [
+    {
+      "src": "/img/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/img/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
